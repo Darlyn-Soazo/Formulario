@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Contacto</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    .contenedor {
+      width: 90%;
+      max-width: 500px;
+      margin: 50px auto;
+      background-color: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    .nota {
+      font-size: 13px;
+      color: #666;
+      margin-top: 15px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="contenedor">
+    <h1>Contacto</h1>
+
+    <!-- 
+      IMPORTANTE:
+      1. Cambia TU_CORREO@EMAIL.COM por tu correo real.
+      2. Cambia tu-usuario y tu-repositorio por los datos de tu GitHub Pages.
+    -->
+    <form action="https://formsubmit.co/TU_CORREO@EMAIL.COM" method="POST">
+
+      <!-- Asunto del correo que recibirás -->
+      <input type="hidden" name="_subject" value="Nuevo mensaje desde mi sitio web">
+
+      <!-- Muestra los datos en formato tabla en el correo -->
+      <input type="hidden" name="_template" value="table">
+
+      <!-- Página a la que se enviará al usuario después de enviar el formulario -->
+      <input type="hidden" name="_next" value="https://tu-usuario.github.io/tu-repositorio/gracias.html">
+
+      <!-- Para pruebas puedes dejarlo en false. Si quieres reCAPTCHA, cambia false por true o elimina esta línea -->
+      <input type="hidden" name="_captcha" value="false">
+
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje o comentario:</label>
+      <textarea id="mensaje" name="mensaje" required></textarea>
+
+      <button type="submit">Enviar formulario</button>
+
+      <p class="nota">Recuerda activar FormSubmit desde el correo que llegará en la primera prueba.</p>
+
+    </form>
+  </div>
+
+</body>
+</html>
